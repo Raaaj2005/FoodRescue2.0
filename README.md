@@ -496,8 +496,8 @@ Open a feature request with:
 
 **Need Help or Want to Collaborate?**
 
-📧 **Email:** [samikshabansal2005@gmail.com](mailto:samikshabansal2005@gmail.com)  
-💻 **GitHub:** [View Repository](https://github.com/samiksha-bansal1/FoodRescue2.0)
+📧 **Email:** [rajbrar24112@gmail.com@gmail.com](mailto:rajbrar24112@gmail@gmail.com)  
+💻 **GitHub:** [View Repository](https://github.com/Raaaj2005/FoodRescue2.0)
 
 ---
 
